@@ -1,0 +1,1908 @@
+{
+  "metadata": {
+    "project": "EvidenceGraph Ranker",
+    "created_at": "deterministic-demo",
+    "candidate_count": 60,
+    "top_n": 50,
+    "runtime_seconds": 0.1463,
+    "ranking_uses_role_relevant_evidence_only": true,
+    "evaluation_mode": "synthetic_proxy"
+  },
+  "rankings": [
+    {
+      "candidate_id": "SYN_0000003",
+      "rank": 1,
+      "final_score": 100.0,
+      "fit_score": 46.183,
+      "proof_score": 19.4325,
+      "confidence_score": 90.0,
+      "hireability_score": 15.7219,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Search Relevance Engineer with 5.8 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000001",
+      "rank": 2,
+      "final_score": 100.0,
+      "fit_score": 44.8475,
+      "proof_score": 19.9147,
+      "confidence_score": 90.0,
+      "hireability_score": 16.112,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 6.8 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000002",
+      "rank": 3,
+      "final_score": 100.0,
+      "fit_score": 44.8475,
+      "proof_score": 19.9147,
+      "confidence_score": 90.0,
+      "hireability_score": 16.112,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 7.3 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000004",
+      "rank": 4,
+      "final_score": 100.0,
+      "fit_score": 44.8475,
+      "proof_score": 19.9147,
+      "confidence_score": 90.0,
+      "hireability_score": 16.112,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 9.0 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000005",
+      "rank": 5,
+      "final_score": 100.0,
+      "fit_score": 44.8475,
+      "proof_score": 19.9147,
+      "confidence_score": 90.0,
+      "hireability_score": 16.112,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 8.1 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000051",
+      "rank": 6,
+      "final_score": 100.0,
+      "fit_score": 51.0117,
+      "proof_score": 22.652,
+      "confidence_score": 90.0,
+      "hireability_score": 4.5816,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "availability unclear or negative"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: missing last active date. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 5.4 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000052",
+      "rank": 7,
+      "final_score": 100.0,
+      "fit_score": 51.0117,
+      "proof_score": 22.652,
+      "confidence_score": 90.0,
+      "hireability_score": 4.5816,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "availability unclear or negative"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: missing last active date. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 8.0 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000053",
+      "rank": 8,
+      "final_score": 100.0,
+      "fit_score": 51.0117,
+      "proof_score": 22.652,
+      "confidence_score": 90.0,
+      "hireability_score": 4.5816,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "availability unclear or negative"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: missing last active date. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 8.8 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000054",
+      "rank": 9,
+      "final_score": 100.0,
+      "fit_score": 51.0117,
+      "proof_score": 22.652,
+      "confidence_score": 90.0,
+      "hireability_score": 4.5816,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "availability unclear or negative"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: missing last active date. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 8.4 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000055",
+      "rank": 10,
+      "final_score": 100.0,
+      "fit_score": 51.0117,
+      "proof_score": 22.652,
+      "confidence_score": 90.0,
+      "hireability_score": 4.5816,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "availability unclear or negative"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: missing last active date. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 5.9 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000006",
+      "rank": 11,
+      "final_score": 100.0,
+      "fit_score": 46.0111,
+      "proof_score": 13.742,
+      "confidence_score": 66.0844,
+      "hireability_score": 20.4575,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems",
+        "matching systems",
+        "search relevance",
+        "matching policy",
+        "product outcomes"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Lead AI Engineer with 8.0 yrs; career evidence includes search and discovery, matching layer, and relevance systems; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000007",
+      "rank": 12,
+      "final_score": 100.0,
+      "fit_score": 46.0111,
+      "proof_score": 13.742,
+      "confidence_score": 66.0844,
+      "hireability_score": 20.4575,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems",
+        "matching systems",
+        "search relevance",
+        "matching policy",
+        "product outcomes"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Lead AI Engineer with 6.4 yrs; career evidence includes search and discovery, matching layer, and relevance systems; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000008",
+      "rank": 13,
+      "final_score": 100.0,
+      "fit_score": 46.0111,
+      "proof_score": 13.742,
+      "confidence_score": 66.0844,
+      "hireability_score": 20.4575,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems",
+        "matching systems",
+        "search relevance",
+        "matching policy",
+        "product outcomes"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Lead AI Engineer with 8.0 yrs; career evidence includes search and discovery, matching layer, and relevance systems; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000009",
+      "rank": 14,
+      "final_score": 100.0,
+      "fit_score": 46.0111,
+      "proof_score": 13.742,
+      "confidence_score": 66.0844,
+      "hireability_score": 20.4575,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems",
+        "matching systems",
+        "search relevance",
+        "matching policy",
+        "product outcomes"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Lead AI Engineer with 7.6 yrs; career evidence includes search and discovery, matching layer, and relevance systems; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000010",
+      "rank": 15,
+      "final_score": 100.0,
+      "fit_score": 46.0111,
+      "proof_score": 13.742,
+      "confidence_score": 66.0844,
+      "hireability_score": 20.4575,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems",
+        "matching systems",
+        "search relevance",
+        "matching policy",
+        "product outcomes"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Lead AI Engineer with 7.5 yrs; career evidence includes search and discovery, matching layer, and relevance systems; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Information Retrieval Systems",
+        "Python",
+        "Ranking Systems"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000046",
+      "rank": 16,
+      "final_score": 100.0,
+      "fit_score": 49.0764,
+      "proof_score": 20.65,
+      "confidence_score": 90.0,
+      "hireability_score": 10.4418,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "London"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: outside India. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Search Relevance Engineer with 7.4 yrs; career evidence includes semantic search, vector search, and faiss; London; response rate 0.75; notice 30 days. Concern: outside India.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000049",
+      "rank": 17,
+      "final_score": 100.0,
+      "fit_score": 49.0764,
+      "proof_score": 20.65,
+      "confidence_score": 90.0,
+      "hireability_score": 10.4418,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "London"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: outside India. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Search Relevance Engineer with 5.7 yrs; career evidence includes semantic search, vector search, and faiss; London; response rate 0.75; notice 30 days. Concern: outside India.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000012",
+      "rank": 18,
+      "final_score": 100.0,
+      "fit_score": 50.0164,
+      "proof_score": 21.0455,
+      "confidence_score": 90.0,
+      "hireability_score": 8.7263,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: not marked open to work. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: stale profile. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: low recruiter response. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: long notice period. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Search Relevance Engineer with 7.3 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.05; notice 150 days. Concern: not marked open to work, stale profile, and low recruiter response.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000014",
+      "rank": 19,
+      "final_score": 100.0,
+      "fit_score": 50.0164,
+      "proof_score": 21.0455,
+      "confidence_score": 90.0,
+      "hireability_score": 8.7263,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: not marked open to work. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: stale profile. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: low recruiter response. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: long notice period. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Search Relevance Engineer with 8.0 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.05; notice 150 days. Concern: not marked open to work, stale profile, and low recruiter response.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000047",
+      "rank": 20,
+      "final_score": 100.0,
+      "fit_score": 47.7314,
+      "proof_score": 21.1953,
+      "confidence_score": 90.0,
+      "hireability_score": 10.7176,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "London"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: outside India. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 5.7 yrs; career evidence includes semantic search, vector search, and faiss; London; response rate 0.75; notice 30 days. Concern: outside India.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000048",
+      "rank": 21,
+      "final_score": 100.0,
+      "fit_score": 47.7314,
+      "proof_score": 21.1953,
+      "confidence_score": 90.0,
+      "hireability_score": 10.7176,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "London"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: outside India. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 7.9 yrs; career evidence includes semantic search, vector search, and faiss; London; response rate 0.75; notice 30 days. Concern: outside India.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000050",
+      "rank": 22,
+      "final_score": 100.0,
+      "fit_score": 47.7314,
+      "proof_score": 21.1953,
+      "confidence_score": 90.0,
+      "hireability_score": 10.7176,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [
+        "London"
+      ],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: outside India. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 5.5 yrs; career evidence includes semantic search, vector search, and faiss; London; response rate 0.75; notice 30 days. Concern: outside India.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000011",
+      "rank": 23,
+      "final_score": 100.0,
+      "fit_score": 48.6703,
+      "proof_score": 21.6123,
+      "confidence_score": 90.0,
+      "hireability_score": 8.9613,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: not marked open to work. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: stale profile. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: low recruiter response. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: long notice period. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 5.4 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.05; notice 150 days. Concern: not marked open to work, stale profile, and low recruiter response.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000013",
+      "rank": 24,
+      "final_score": 100.0,
+      "fit_score": 48.6703,
+      "proof_score": 21.6123,
+      "confidence_score": 90.0,
+      "hireability_score": 8.9613,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: not marked open to work. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: stale profile. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: low recruiter response. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: long notice period. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 7.4 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.05; notice 150 days. Concern: not marked open to work, stale profile, and low recruiter response.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000015",
+      "rank": 25,
+      "final_score": 100.0,
+      "fit_score": 48.6703,
+      "proof_score": 21.6123,
+      "confidence_score": 90.0,
+      "hireability_score": 8.9613,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: not marked open to work. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: stale profile. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: low recruiter response. Recruiter should verify before shortlisting.",
+        "Profile shows risk signal: long notice period. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Machine Learning Engineer with 8.2 yrs; career evidence includes semantic search, vector search, and faiss; Pune, Maharashtra; response rate 0.05; notice 150 days. Concern: not marked open to work, stale profile, and low recruiter response.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000041",
+      "rank": 26,
+      "final_score": 90.7815,
+      "fit_score": 42.8061,
+      "proof_score": 18.886,
+      "confidence_score": 87.865,
+      "hireability_score": 24.6746,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Junior ML Engineer with 2.1 yrs; career evidence includes semantic search, relevance systems, and candidate generation; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000043",
+      "rank": 27,
+      "final_score": 90.7815,
+      "fit_score": 42.8061,
+      "proof_score": 18.886,
+      "confidence_score": 87.865,
+      "hireability_score": 24.6746,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Junior ML Engineer with 1.7 yrs; career evidence includes semantic search, relevance systems, and candidate generation; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000044",
+      "rank": 28,
+      "final_score": 90.7815,
+      "fit_score": 42.8061,
+      "proof_score": 18.886,
+      "confidence_score": 87.865,
+      "hireability_score": 24.6746,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Junior ML Engineer with 1.8 yrs; career evidence includes semantic search, relevance systems, and candidate generation; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000042",
+      "rank": 29,
+      "final_score": 86.952,
+      "fit_score": 40.7236,
+      "proof_score": 19.7178,
+      "confidence_score": 84.07,
+      "hireability_score": 25.7613,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Junior ML Engineer with 2.4 yrs; career evidence includes semantic search, candidate generation, and two-tower; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000045",
+      "rank": 30,
+      "final_score": 86.952,
+      "fit_score": 40.7236,
+      "proof_score": 19.7178,
+      "confidence_score": 84.07,
+      "hireability_score": 25.7613,
+      "risk_score": 100.0,
+      "positive_evidence": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps",
+        "Python",
+        "Two-Tower Models",
+        "Vector Search",
+        "hybrid/semantic search"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Junior ML Engineer with 2.2 yrs; career evidence includes semantic search, candidate generation, and two-tower; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Cross Encoder",
+        "Docker",
+        "Learning to Rank",
+        "MLOps"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000016",
+      "rank": 31,
+      "final_score": 71.441,
+      "fit_score": 40.5676,
+      "proof_score": 18.8277,
+      "confidence_score": 14.81,
+      "hireability_score": 26.8453,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search",
+        "hybrid search",
+        "semantic search",
+        "candidate matching",
+        "ranking"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 6.6 yrs; profile claims include hybrid search, semantic search, and candidate matching; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000017",
+      "rank": 32,
+      "final_score": 71.441,
+      "fit_score": 40.5676,
+      "proof_score": 18.8277,
+      "confidence_score": 14.81,
+      "hireability_score": 26.8453,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search",
+        "hybrid search",
+        "semantic search",
+        "candidate matching",
+        "ranking"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 6.4 yrs; profile claims include hybrid search, semantic search, and candidate matching; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000018",
+      "rank": 33,
+      "final_score": 71.441,
+      "fit_score": 40.5676,
+      "proof_score": 18.8277,
+      "confidence_score": 14.81,
+      "hireability_score": 26.8453,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search",
+        "hybrid search",
+        "semantic search",
+        "candidate matching",
+        "ranking"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 5.7 yrs; profile claims include hybrid search, semantic search, and candidate matching; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000019",
+      "rank": 34,
+      "final_score": 71.441,
+      "fit_score": 40.5676,
+      "proof_score": 18.8277,
+      "confidence_score": 14.81,
+      "hireability_score": 26.8453,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search",
+        "hybrid search",
+        "semantic search",
+        "candidate matching",
+        "ranking"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 8.9 yrs; profile claims include hybrid search, semantic search, and candidate matching; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000020",
+      "rank": 35,
+      "final_score": 71.441,
+      "fit_score": 40.5676,
+      "proof_score": 18.8277,
+      "confidence_score": 14.81,
+      "hireability_score": 26.8453,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search",
+        "hybrid search",
+        "semantic search",
+        "candidate matching",
+        "ranking"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior AI Engineer with 5.0 yrs; profile claims include hybrid search, semantic search, and candidate matching; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "RAG",
+        "Vector Search"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000056",
+      "rank": 36,
+      "final_score": 57.9862,
+      "fit_score": 18.3373,
+      "proof_score": 19.3484,
+      "confidence_score": 24.4944,
+      "hireability_score": 35.5633,
+      "risk_score": 75.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments",
+        "retrieval evaluation",
+        "evaluation",
+        "a/b testing",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Software Engineer with 8.7 yrs; career evidence includes retrieval evaluation, evaluation, and A/B testing; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000057",
+      "rank": 37,
+      "final_score": 57.9862,
+      "fit_score": 18.3373,
+      "proof_score": 19.3484,
+      "confidence_score": 24.4944,
+      "hireability_score": 35.5633,
+      "risk_score": 75.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments",
+        "retrieval evaluation",
+        "evaluation",
+        "a/b testing",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Software Engineer with 6.6 yrs; career evidence includes retrieval evaluation, evaluation, and A/B testing; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000058",
+      "rank": 38,
+      "final_score": 57.9862,
+      "fit_score": 18.3373,
+      "proof_score": 19.3484,
+      "confidence_score": 24.4944,
+      "hireability_score": 35.5633,
+      "risk_score": 75.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments",
+        "retrieval evaluation",
+        "evaluation",
+        "a/b testing",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Software Engineer with 6.5 yrs; career evidence includes retrieval evaluation, evaluation, and A/B testing; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000059",
+      "rank": 39,
+      "final_score": 57.9862,
+      "fit_score": 18.3373,
+      "proof_score": 19.3484,
+      "confidence_score": 24.4944,
+      "hireability_score": 35.5633,
+      "risk_score": 75.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments",
+        "retrieval evaluation",
+        "evaluation",
+        "a/b testing",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Software Engineer with 6.6 yrs; career evidence includes retrieval evaluation, evaluation, and A/B testing; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000060",
+      "rank": 40,
+      "final_score": 57.9862,
+      "fit_score": 18.3373,
+      "proof_score": 19.3484,
+      "confidence_score": 24.4944,
+      "hireability_score": 35.5633,
+      "risk_score": 75.0,
+      "positive_evidence": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments",
+        "retrieval evaluation",
+        "evaluation",
+        "a/b testing",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Software Engineer with 8.5 yrs; career evidence includes retrieval evaluation, evaluation, and A/B testing; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "Python",
+        "offline evaluation",
+        "online experiments"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000036",
+      "rank": 41,
+      "final_score": 56.8287,
+      "fit_score": 24.5101,
+      "proof_score": 25.7259,
+      "confidence_score": 18.5194,
+      "hireability_score": 32.5445,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes",
+        "Python",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Backend Engineer with 6.7 yrs; skills include Docker, FastAPI, and Kafka; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000037",
+      "rank": 42,
+      "final_score": 56.8287,
+      "fit_score": 24.5101,
+      "proof_score": 25.7259,
+      "confidence_score": 18.5194,
+      "hireability_score": 32.5445,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes",
+        "Python",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Backend Engineer with 8.5 yrs; skills include Docker, FastAPI, and Kafka; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000038",
+      "rank": 43,
+      "final_score": 56.8287,
+      "fit_score": 24.5101,
+      "proof_score": 25.7259,
+      "confidence_score": 18.5194,
+      "hireability_score": 32.5445,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes",
+        "Python",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Backend Engineer with 6.7 yrs; skills include Docker, FastAPI, and Kafka; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000039",
+      "rank": 44,
+      "final_score": 56.8287,
+      "fit_score": 24.5101,
+      "proof_score": 25.7259,
+      "confidence_score": 18.5194,
+      "hireability_score": 32.5445,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes",
+        "Python",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Backend Engineer with 7.6 yrs; skills include Docker, FastAPI, and Kafka; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000040",
+      "rank": 45,
+      "final_score": 56.8287,
+      "fit_score": 24.5101,
+      "proof_score": 25.7259,
+      "confidence_score": 18.5194,
+      "hireability_score": 32.5445,
+      "risk_score": 40.0,
+      "positive_evidence": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes",
+        "Python",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "Senior Backend Engineer with 7.8 yrs; skills include Docker, FastAPI, and Kafka; Pune, Maharashtra; response rate 0.75; notice 30 days.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "Kubernetes"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000031",
+      "rank": 46,
+      "final_score": 51.5267,
+      "fit_score": 38.9796,
+      "proof_score": 16.5594,
+      "confidence_score": 11.7994,
+      "hireability_score": 29.6584,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: non-target ML domain. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "AI Research Engineer with 8.3 yrs; skills include Machine Learning and NLP; Pune, Maharashtra; response rate 0.75; notice 30 days. Concern: non-target ML domain.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000032",
+      "rank": 47,
+      "final_score": 51.5267,
+      "fit_score": 38.9796,
+      "proof_score": 16.5594,
+      "confidence_score": 11.7994,
+      "hireability_score": 29.6584,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: non-target ML domain. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "AI Research Engineer with 8.7 yrs; skills include Machine Learning and NLP; Pune, Maharashtra; response rate 0.75; notice 30 days. Concern: non-target ML domain.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000033",
+      "rank": 48,
+      "final_score": 51.5267,
+      "fit_score": 38.9796,
+      "proof_score": 16.5594,
+      "confidence_score": 11.7994,
+      "hireability_score": 29.6584,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: non-target ML domain. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "AI Research Engineer with 6.7 yrs; skills include Machine Learning and NLP; Pune, Maharashtra; response rate 0.75; notice 30 days. Concern: non-target ML domain.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000034",
+      "rank": 49,
+      "final_score": 51.5267,
+      "fit_score": 38.9796,
+      "proof_score": 16.5594,
+      "confidence_score": 11.7994,
+      "hireability_score": 29.6584,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: non-target ML domain. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "AI Research Engineer with 7.8 yrs; skills include Machine Learning and NLP; Pune, Maharashtra; response rate 0.75; notice 30 days. Concern: non-target ML domain.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ]
+    },
+    {
+      "candidate_id": "SYN_0000035",
+      "rank": 50,
+      "final_score": 51.5267,
+      "fit_score": 38.9796,
+      "proof_score": 16.5594,
+      "confidence_score": 11.7994,
+      "hireability_score": 29.6584,
+      "risk_score": 0.0,
+      "positive_evidence": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ],
+      "negative_evidence": [
+        "unclear"
+      ],
+      "missing_evidence": [
+        "retrieval/search proof",
+        "leadership or ownership evidence"
+      ],
+      "risks": [
+        "Profile shows risk signal: non-target ML domain. Recruiter should verify before shortlisting."
+      ],
+      "interview_focus": [
+        "Verify retrieval/search proof",
+        "Verify leadership or ownership evidence"
+      ],
+      "explanation": "AI Research Engineer with 5.8 yrs; skills include Machine Learning and NLP; Pune, Maharashtra; response rate 0.75; notice 30 days. Concern: non-target ML domain.",
+      "ranking_uses_role_relevant_evidence_only": true,
+      "reasons": [
+        "Machine Learning",
+        "NLP",
+        "shipped/deployed/live evidence"
+      ]
+    }
+  ]
+}

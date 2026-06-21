@@ -7,6 +7,9 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
 
 # Challenge data and generated outputs
 candidates.jsonl
@@ -16,6 +19,7 @@ sample_submission.csv
 submission.csv
 *.csv
 !tests/fixtures/*.csv
+!outputs/*.csv
 .synthetic-eval*/
 
 # Local metadata with private contact info
