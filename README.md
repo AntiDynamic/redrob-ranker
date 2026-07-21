@@ -13,19 +13,19 @@ python -m pip install -r requirements.txt
 Run the ranker:
 
 ```powershell
-python rank.py --candidates "..\\[PUB] India_runs_data_and_ai_challenge\\India_runs_data_and_ai_challenge\\candidates.jsonl" --out submission.csv
+python rank.py --candidates "candidates.jsonl" --out submission.csv
 ```
 
 For local tuning, write component scores and a top-100 audit file:
 
 ```powershell
-python rank.py --candidates "..\\[PUB] India_runs_data_and_ai_challenge\\India_runs_data_and_ai_challenge\\candidates.jsonl" --out submission.csv --debug-out scored_candidates.csv --audit-out top100_audit.csv
+python rank.py --candidates "candidates.jsonl" --out submission.csv --debug-out scored_candidates.csv --audit-out top100_audit.csv
 ```
 
 Validate the generated file with the challenge validator:
 
 ```powershell
-python "..\\[PUB] India_runs_data_and_ai_challenge\\India_runs_data_and_ai_challenge\\validate_submission.py" submission.csv
+python validate_submission.py submission.csv
 ```
 
 On the development machine, the full 100K-candidate run with debug and audit outputs completed in 111.27 seconds on CPU.
